@@ -1,7 +1,51 @@
 # CloudOps Desk
 
 CloudOps Desk is a MERN stack cloud incident management application developed by Jeevan K for the Frigga Cloud Software Developer Internship Assessment. It provides a personal workspace for reporting, tracking and reviewing cloud service incidents.
+## Live Deployment
 
+CloudOps Desk is deployed using Vercel for the frontend,
+Render for the backend, and MongoDB Atlas for the database.
+
+| Resource | Link |
+| --- | --- |
+| Live Application | [Launch CloudOps Desk](https://cloud-ops-desk-virid.vercel.app/) |
+| Backend API | [API Health Check](https://cloudops-desk-api-i1lo.onrender.com/api/health) |
+| GitHub Repository | [Source Code](https://github.com/jeevank2865/CloudOps-Desk) |
+| Code0 Documentation | [Development Activities](docs/code0-usage.md) |
+| Testing Documentation | [Testing Results](docs/testing.md) |
+| Application Screenshots | [View Screenshots](docs/screenshots) |
+
+
+### Deployment Architecture
+
+```mermaid
+flowchart LR
+    U[User Browser] --> V[Vercel - React Frontend]
+    V -->|REST API and JWT| R[Render - Express Backend]
+    R --> M[(MongoDB Atlas)]
+
+```
+```markdown
+### Deployment Configuration
+
+| Component | Platform |
+| --- | --- |
+| Frontend | Vercel |
+| Backend | Render |
+| Database | MongoDB Atlas |
+| Version Control | GitHub |
+
+### Deployment Note
+
+The backend is hosted on Render's free tier. The initial
+API request may take longer if the service has been inactive.
+
+Please allow the backend to start before attempting to
+register or log in.
+
+The API health endpoint confirms API responsiveness,
+not ongoing database connectivity.
+```
 ## Problem statement
 
 Cloud incidents need consistent records of affected services, severity, status and resolution. Scattered notes make it harder to find an incident, understand its progress and see the overall workload.
