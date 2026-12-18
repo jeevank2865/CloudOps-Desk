@@ -178,9 +178,37 @@ The reported latest backend run had **12 tests passed, 0 failed, 0 skipped** in 
 
 Dashboard and incident routes are lazy-loaded. The reported main JavaScript bundle decreased from **787.34 kB** to **339.08 kB**; the dashboard and incidents chunks were **441.61 kB** and **10.03 kB**, respectively. These are build artifact sizes from the reported builds, not measured network transfer or runtime performance. Incident indexes support owner and common sort/filter patterns.
 
-## Application screenshots
+## Application Screenshots
 
-No screenshots are embedded here. Add genuine captures of the login, dashboard and incident workflows to `docs/screenshots/` when available; do not include credentials or sensitive incident data.
+### Login
+![Login](docs/screenshots/login.png)
+
+### Registration
+![Registration](docs/screenshots/register.png)
+
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Incident Management
+![Incidents](docs/screenshots/incidents.png)
+
+### Create Incident
+![Create Incident](docs/screenshots/create-incident.png)
+
+### Incident Details
+![Incident Details](docs/screenshots/incident-details.png)
+
+### Edit Incident
+![Edit Incident](docs/screenshots/edit-incident.png)
+
+### Mobile Responsive Design
+![Mobile View](docs/screenshots/mobile-view.png)
+
+### Automated Test Results
+![Backend Tests](docs/screenshots/backend-tests.png)
+
+### Code0 Security Review
+![Code0 Review](docs/screenshots/code0-review.png)
 
 ## Known limitations
 
