@@ -195,14 +195,10 @@ Dashboard and incident routes are lazy-loaded. The reported main JavaScript bund
 ### Create Incident
 ![Create Incident](docs/screenshots/create-incident.png)
 
-### Incident Details
-![Incident Details](docs/screenshots/incident-details.png)
 
 ### Edit Incident
 ![Edit Incident](docs/screenshots/edit-incident.png)
 
-### Mobile Responsive Design
-![Mobile View](docs/screenshots/mobile-view.png)
 
 ### Automated Test Results
 ![Backend Tests](docs/screenshots/backend-tests.png)
