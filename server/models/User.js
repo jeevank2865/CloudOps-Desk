@@ -24,6 +24,7 @@ const userSchema = new mongoose.Schema(
       required: true,
       select: false,
       minlength: 8,
+      validate: { validator: (value) => Buffer.byteLength(value, 'utf8') <= 72, message: 'Password must be at most 72 UTF-8 bytes' },
     },
   },
   { timestamps: true },

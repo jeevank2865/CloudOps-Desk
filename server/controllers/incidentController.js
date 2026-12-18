@@ -27,7 +27,8 @@ export const listIncidents = async (req, res, next) => {
 
 export const createIncident = async (req, res, next) => {
   try {
-    const incident = await Incident.create({ ...req.body, reportedBy: req.user._id });
+    const { title, description, service, environment, severity } = req.body;
+    const incident = await Incident.create({ title, description, service, environment, severity, reportedBy: req.user._id });
     return res.status(201).json({ incident });
   } catch (error) {
     return next(error);

@@ -14,8 +14,11 @@ const email = body('email')
 const password = body('password')
   .isString()
   .withMessage('Password must be a string')
-  .isLength({ min: 8, max: 128 })
-  .withMessage('Password must be between 8 and 128 characters');
+  .isLength({ min: 8 })
+  .withMessage('Password must be at least 8 characters')
+  .bail()
+  .custom((value) => Buffer.byteLength(value, 'utf8') <= 72)
+  .withMessage('Password must be at most 72 UTF-8 bytes');
 
 export const registerValidation = [name, email, password];
 export const loginValidation = [email, password];
